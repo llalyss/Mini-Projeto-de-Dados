@@ -1,4 +1,4 @@
-# Mini-Projeto-de-Dados
+# Mini-Projeto de Dados
 
 # Prática de Machine Learning: Titanic
 
